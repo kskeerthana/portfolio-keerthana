@@ -77,7 +77,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className={styles.portfolio} data-active={active}>
+    <div className={styles.portfolio}>
       <Head>
         <title>Keerthana Kuppi Srinivasan | Full Stack Engineer</title>
         <meta name="description" content="Full-stack developer working across React interfaces, NestJS and Django APIs, and mobile apps." />
