@@ -161,14 +161,14 @@ export default function Home() {
                 </article>
               ))}
             </div>
-            <details className={styles.more}>
-              <summary>More projects</summary>
+            <div className={styles.more}>
+              <h3>More projects</h3>
               <ul>
                 {moreProjects.map((project) => (
                   <li key={project.title}><a href={project.githubLink}>{project.title} <span aria-hidden="true">↗</span></a></li>
                 ))}
               </ul>
-            </details>
+            </div>
           </div>
         </section>
 
