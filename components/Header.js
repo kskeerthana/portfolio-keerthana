@@ -23,9 +23,6 @@ const Header = () => {
         <Link href="/projects" legacyBehavior>
           <a className="hover:text-gray-300">Projects</a>
         </Link>
-        <Link href="/skills" legacyBehavior>
-          <a className="hover:text-gray-300">Skills</a>
-        </Link>
         <a href="https://drive.google.com/file/d/1oUXsMVTsGZQAhhjlycMJRrGimtgked8M/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="hover:text-gray-300">
           Resume
         </a>
@@ -47,9 +44,6 @@ const Header = () => {
           </Link>
           <Link href="/projects" legacyBehavior>
             <a className="hover:text-gray-300" onClick={toggleMenu}>Projects</a>
-          </Link>
-          <Link href="/skills" legacyBehavior>
-            <a className="hover:text-gray-300" onClick={toggleMenu}>Skills</a>
           </Link>
           <a href="https://drive.google.com/file/d/1zfuwf0uYheRZBkw2GV3G__REkrJS3aLz/view?usp=drive_link" target="_blank" rel="noopener noreferrer" className="hover:text-gray-300" onClick={toggleMenu}>
             Resume
